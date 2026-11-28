@@ -1,7 +1,7 @@
 # Sqlain-Israr
 
 
-<h1 align="center">Hi 👋, I'm Raja</h1>
+<h1 align="center">Hi 👋, I'm Sqlain Israr</h1>
 
 <h3 align="center">
   Software Engineering Student | Aspiring Software Developer
@@ -42,9 +42,9 @@
 
 ### 🌐 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_LINK
-- Instagram: YOUR_INSTAGRAM_LINK
-- Email: YOUR_EMAIL
+- LinkedIn: https://www.linkedin.com/in/sqlain-israr
+- Instagram: https://www.instagram.com/raja_sqlain._.10?knvt=MWVlaW16djUxaHlmYg==
+- Email: sqlainisrar90@gmail.com
 
 ---
 
