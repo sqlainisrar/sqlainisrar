@@ -42,7 +42,7 @@
 
 ### 🌐 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/sqlain-israr
+- LinkedIn: (https://www.linkedin.com/in/sqlain-israr-625169292?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - Instagram: https://www.instagram.com/raja_sqlain._.10?knvt=MWVlaW16djUxaHlmYg==
 - Email: sqlainisrar90@gmail.com
 
