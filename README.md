@@ -28,12 +28,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,cpp,java,python,git,github,vscode" />
 </p>
 
-### 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
-
 ### 🔥 GitHub Streak
 
 <p>
