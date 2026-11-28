@@ -37,8 +37,8 @@
 ### 🌐 Connect With Me
 
 - Email: sqlainisrar90@gmail.com
-- LinkedIn: (https://www.linkedin.com/in/sqlain-israr-625169292?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - Instagram: https://www.instagram.com/raja_sqlain._.10?knvt=MWVlaW16djUxaHlmYg==
+- LinkedIn: (https://www.linkedin.com/in/sqlain-israr-625169292?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ---
 
